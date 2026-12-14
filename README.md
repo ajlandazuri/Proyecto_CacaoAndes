@@ -1,10 +1,10 @@
 # CacaoAndes · Seguridad Blockchain y Smart Contracts
 
-Laboratorio autónomo de la semana 2. Entrega de Andy Jhoel Landázuri Ruales. Material base de Iván Reyes, [repositorio oficial](https://github.com/lobo087/semana2-seguridad-blockchain).
+Laboratorio autónomo de la semana 2.
 
 El registro administra autorizaciones de despacho en una EVM local. La entrega incluye una política de consulta RPC, controles sobre mensajes externos, un registro con roles y topes y una actualización de V1 a V2 con conservación del estado.
 
-**Informe de la actividad** · [Leer en GitHub](docs/INFORME.md) · [Descargar PDF](docs/Informe_CacaoAndes_Semana2.pdf)
+**Informe de la actividad**
 
 ## Ejecutar desde la raíz
 
