@@ -4,6 +4,8 @@ Laboratorio autónomo de la semana 2. Entrega de Andy Jhoel Landázuri Ruales. M
 
 El registro administra autorizaciones de despacho en una EVM local. La entrega incluye una política de consulta RPC, controles sobre mensajes externos, un registro con roles y topes y una actualización de V1 a V2 con conservación del estado.
 
+**Informe de la actividad** · [Leer en GitHub](docs/INFORME.md) · [Descargar PDF](docs/Informe_CacaoAndes_Semana2.pdf)
+
 ## Ejecutar desde la raíz
 
 Use Node.js 24. Para esta entrega se utilizó 24.24.0. La instalación requiere acceso al registro npm. Los pasos siguientes usan compilación y ejecución locales.
