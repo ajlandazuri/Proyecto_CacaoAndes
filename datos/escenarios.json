@@ -1,0 +1,110 @@
+{
+  "elevado": {
+    "modelo": "PoW",
+    "poder": [
+      {
+        "operador": "A",
+        "peso": 30
+      },
+      {
+        "operador": "A",
+        "peso": 25
+      },
+      {
+        "operador": "B",
+        "peso": 45
+      }
+    ],
+    "validadores": [
+      {
+        "id": "v1",
+        "operador": "A"
+      },
+      {
+        "id": "v2",
+        "operador": "A"
+      },
+      {
+        "id": "v3",
+        "operador": "A"
+      }
+    ],
+    "pares": [
+      {
+        "id": "p1",
+        "proveedor": "unico"
+      },
+      {
+        "id": "p2",
+        "proveedor": "unico"
+      }
+    ],
+    "confirmaciones": 1,
+    "confirmacionesRequeridas": 3
+  },
+  "mitigado": {
+    "modelo": "PoW",
+    "poder": [
+      {
+        "operador": "A",
+        "peso": 40
+      },
+      {
+        "operador": "B",
+        "peso": 35
+      },
+      {
+        "operador": "C",
+        "peso": 25
+      }
+    ],
+    "validadores": [
+      {
+        "id": "v1",
+        "operador": "A"
+      },
+      {
+        "id": "v2",
+        "operador": "B"
+      },
+      {
+        "id": "v3",
+        "operador": "C"
+      }
+    ],
+    "pares": [
+      {
+        "id": "p1",
+        "proveedor": "uno"
+      },
+      {
+        "id": "p2",
+        "proveedor": "dos"
+      }
+    ],
+    "confirmaciones": 3,
+    "confirmacionesRequeridas": 3
+  },
+  "dependencia": {
+    "politica": {
+      "redOrigen": "origen-aula",
+      "ultimoNonce": 10,
+      "maxEdadSegundos": 60,
+      "fuentesPermitidas": [
+        "fuenteA",
+        "fuenteB",
+        "fuenteC"
+      ]
+    },
+    "mensaje": {
+      "redOrigen": "origen-aula",
+      "nonce": 11,
+      "pruebaValida": true,
+      "edadSegundos": 10,
+      "fuentes": [
+        "fuenteA",
+        "fuenteB"
+      ]
+    }
+  }
+}

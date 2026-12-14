@@ -1,0 +1,28 @@
+{
+  "inicial": {
+    "host": "0.0.0.0",
+    "autenticacion": false,
+    "metodos": [
+      "eth_chainId",
+      "eth_call",
+      "eth_sendTransaction",
+      "admin_peers",
+      "personal_unlockAccount"
+    ],
+    "limiteCuerpo": null,
+    "limiteSesion": null
+  },
+  "objetivo": {
+    "host": "127.0.0.1",
+    "autenticacion": true,
+    "metodos": [
+      "eth_chainId",
+      "eth_blockNumber",
+      "eth_call",
+      "eth_getTransactionReceipt"
+    ],
+    "limiteCuerpo": 2048,
+    "limiteSesion": 8
+  },
+  "alcance": "Inventario de configuración del caso. El servidor inicial expuesto no se inicia; las comprobaciones HTTP utilizan la pasarela local."
+}

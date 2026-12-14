@@ -1,0 +1,96 @@
+{
+  "compatible": true,
+  "original": [
+    {
+      "astId": 57,
+      "contract": "contracts/RegistroV1.sol:RegistroV1",
+      "label": "totalProcesado",
+      "offset": 0,
+      "slot": "0",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 59,
+      "contract": "contracts/RegistroV1.sol:RegistroV1",
+      "label": "limitePorOperacion",
+      "offset": 0,
+      "slot": "1",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 61,
+      "contract": "contracts/RegistroV1.sol:RegistroV1",
+      "label": "limiteDiario",
+      "offset": 0,
+      "slot": "2",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 65,
+      "contract": "contracts/RegistroV1.sol:RegistroV1",
+      "label": "procesadoPorDia",
+      "offset": 0,
+      "slot": "3",
+      "type": "t_mapping(t_uint256,t_uint256)"
+    },
+    {
+      "astId": 69,
+      "contract": "contracts/RegistroV1.sol:RegistroV1",
+      "label": "referencias",
+      "offset": 0,
+      "slot": "4",
+      "type": "t_mapping(t_bytes32,t_bool)"
+    }
+  ],
+  "siguiente": [
+    {
+      "astId": 57,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "totalProcesado",
+      "offset": 0,
+      "slot": "0",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 59,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "limitePorOperacion",
+      "offset": 0,
+      "slot": "1",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 61,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "limiteDiario",
+      "offset": 0,
+      "slot": "2",
+      "type": "t_uint256"
+    },
+    {
+      "astId": 65,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "procesadoPorDia",
+      "offset": 0,
+      "slot": "3",
+      "type": "t_mapping(t_uint256,t_uint256)"
+    },
+    {
+      "astId": 69,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "referencias",
+      "offset": 0,
+      "slot": "4",
+      "type": "t_mapping(t_bytes32,t_bool)"
+    },
+    {
+      "astId": 354,
+      "contract": "contracts/RegistroV2.sol:RegistroV2",
+      "label": "limiteGlobal",
+      "offset": 0,
+      "slot": "5",
+      "type": "t_uint256"
+    }
+  ],
+  "alcance": "Comprobación del prefijo de variables del caso, no auditoría completa de upgrades."
+}

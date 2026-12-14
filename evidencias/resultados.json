@@ -1,0 +1,255 @@
+{
+  "caso": "CacaoAndes",
+  "total": 40,
+  "correctas": 40,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "R01 indicadores de riesgo elevado",
+      "grupo": "red",
+      "estado": "OK"
+    },
+    {
+      "caso": "R02 escenario con controles aplicados",
+      "grupo": "red",
+      "estado": "OK"
+    },
+    {
+      "caso": "R03 el indicador PoW no se aplica a otro modelo",
+      "grupo": "red",
+      "estado": "OK"
+    },
+    {
+      "caso": "R04 mitad exacta no se etiqueta como mayoría PoW",
+      "grupo": "red",
+      "estado": "OK"
+    },
+    {
+      "caso": "P01 consulta autorizada",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "P02 credencial incorrecta",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "P03 origen fuera de política",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "P04 métodos administrativos y de escritura bloqueados",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "H01 pasarela consulta el chainId de la EVM local",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "H02 pasarela rechaza credencial incorrecta",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "H03 límite de solicitudes de la sesión",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "H04 eth_call consulta el acumulado sin escribir",
+      "grupo": "rpc",
+      "estado": "OK"
+    },
+    {
+      "caso": "D01 entrada externa cumple la política",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "D02 ausencia de prueba admitida",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "D03 dominio de origen incorrecto",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "D04 repetición de nonce",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "D05 información vencida",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "D06 fuentes repetidas o no admitidas",
+      "grupo": "dependencias",
+      "estado": "OK"
+    },
+    {
+      "caso": "C01 transacción cambia storage y emite evento con gas",
+      "grupo": "contrato",
+      "estado": "OK",
+      "evidencia": {
+        "gasUsado": "105354",
+        "evento": "OperacionRegistrada"
+      }
+    },
+    {
+      "caso": "C02 consulta view no genera bloque ni modifica storage",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C03 cuenta sin rol no registra",
+      "grupo": "contrato",
+      "estado": "OK",
+      "evidencia": {
+        "status": 0,
+        "gasUsado": "29459",
+        "logs": 0
+      }
+    },
+    {
+      "caso": "C04 cantidad cero rechazada",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C05 referencia vacía rechazada",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C06 operación superior al límite rechazada",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C07 frontera exacta por operación aceptada",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C08 referencia repetida rechazada",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C09 exceso diario y reversión de referencias",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C10 frontera diaria exacta y siguiente unidad",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C11 pausa detiene al operador",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C12 operador no puede pausar",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "C13 inicialización única y bloqueo de la implementación",
+      "grupo": "contrato",
+      "estado": "OK"
+    },
+    {
+      "caso": "U01 almacenamiento conserva el prefijo y añade límite global",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U02 actualización exige rol y pausa previa",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U03 actualización conserva dirección código del proxy estado y roles",
+      "grupo": "actualizacion",
+      "estado": "OK",
+      "evidencia": {
+        "antes": {
+          "proxy": "0x6E8006A202F70e9A7f5bACabC474DC21b6bdd00b",
+          "version": "V1",
+          "total": "1300",
+          "limiteOperacion": "800",
+          "limiteDiario": "1400",
+          "pausado": false,
+          "implementacionSlot": "0x0000000000000000000000000146c44c667af5594adb7b930e96b85683b2c894",
+          "slots": [
+            "0x0000000000000000000000000000000000000000000000000000000000000514",
+            "0x0000000000000000000000000000000000000000000000000000000000000320",
+            "0x0000000000000000000000000000000000000000000000000000000000000578",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ]
+        },
+        "despues": {
+          "proxy": "0x6E8006A202F70e9A7f5bACabC474DC21b6bdd00b",
+          "version": "V2",
+          "total": "1300",
+          "limiteOperacion": "800",
+          "limiteDiario": "1400",
+          "pausado": true,
+          "implementacionSlot": "0x00000000000000000000000021cc59d800932c3409c01a94811a46cddeaaa65b",
+          "slots": [
+            "0x0000000000000000000000000000000000000000000000000000000000000514",
+            "0x0000000000000000000000000000000000000000000000000000000000000320",
+            "0x0000000000000000000000000000000000000000000000000000000000000578",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x00000000000000000000000000000000000000000000000000000000000007d0"
+          ]
+        }
+      }
+    },
+    {
+      "caso": "U04 configuración global no puede quedar bajo el acumulado",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U05 V2 sin configurar rechaza operaciones",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U06 exceso global rechazado después del cambio de día",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U07 operación legítima de V2 aceptada",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U08 frontera global exacta y siguiente unidad",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U09 V2 conserva controles unitarios diarios y de pausa",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    }
+  ],
+  "alcancePruebas": "Cada comprobación usa un snapshot que se revierte después; los recibos de la demostración final se guardan por separado."
+}

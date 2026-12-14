@@ -1,0 +1,13 @@
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+import { compilar, compararAlmacenamiento } from '../src/compilar.mjs';
+const require = createRequire(import.meta.url);
+if (Number(process.versions.node.split('.')[0]) < 24) throw new Error('Utilice Node.js 24 para esta preparación.');
+const dependencias = ['hardhat', 'ethers', 'solc', '@openzeppelin/contracts', '@openzeppelin/contracts-upgradeable'];
+for (const nombre of dependencias) require.resolve(nombre === 'hardhat' ? 'hardhat' : nombre === '@openzeppelin/contracts' ? nombre + '/proxy/ERC1967/ERC1967Proxy.sol' : nombre === '@openzeppelin/contracts-upgradeable' ? nombre + '/proxy/utils/Initializable.sol' : nombre);
+const a = compilar();
+const caso = JSON.parse(readFileSync(new URL('../datos/caso.json', import.meta.url), 'utf8'));
+console.log(`Entorno correcto: Node.js ${process.versions.node}; caso ${caso.nombre}.`);
+console.log(`Compilación: ${a.RegistroV1.compilador}; objetivo EVM ${a.RegistroV1.evmVersion}.`);
+console.log(`Prefijo del almacenamiento compatible: ${compararAlmacenamiento(a.RegistroV1, a.RegistroV2).compatible}.`);
+console.log('Ejecute npm test y node scripts/ejecutar.mjs para validar las siete tareas.');

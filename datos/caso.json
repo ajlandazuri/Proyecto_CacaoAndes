@@ -1,0 +1,13 @@
+{
+  "nombre": "CacaoAndes",
+  "unidad": "sacos autorizados",
+  "limiteOperacion": 800,
+  "limiteDiario": 1400,
+  "limiteGlobal": 2000,
+  "primera": 600,
+  "segunda": 700,
+  "intentoDia": 200,
+  "intentoGlobal": 800,
+  "aceptadaV2": 600,
+  "fronteraGlobal": 100
+}
