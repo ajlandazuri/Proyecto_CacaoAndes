@@ -2,8 +2,8 @@
 
 **Universidad Internacional del Ecuador · Maestría en Ciberseguridad**\
 Asignatura: Seguridad Blockchain y Smart Contracts · Semana 2\
-Estudiante: Andy Jhoel Landázuri Ruales · Docente: Iván Reyes\
-Fecha: 13 de diciembre de 2026 · Node.js: 24.24.0 · Revisión técnica: `b275970`
+Estudiantes: Andy Landázuri, Leonardo Mafla y Luis Rimacuna · Docente: Iván Reyes\
+Fecha: 15 de diciembre de 2026 · Node.js: 24.24.0 · Revisión técnica: `b275970`
 
 **Decisión del informe.** Continuar el piloto interno con datos de demostración. Antes de operar con autorizaciones de despacho reales, el comité debe aprobar el gobierno de la actualización, verificar las identidades que participan y exigir evidencia del origen de los datos externos.
 
